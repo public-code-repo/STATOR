@@ -1,0 +1,924 @@
+{
+  "suite": "tool_wait_measured",
+  "seed": 3,
+  "rate": 0.14,
+  "trace_top_rate": 0.21,
+  "window_s": 480,
+  "tool_mean_s": null,
+  "tool_min_s": null,
+  "tool_max_s": null,
+  "fork_k": 3,
+  "n_gen": 32,
+  "memory_budget_gib": 96,
+  "reserve_gib": 16,
+  "guard_gib": 12,
+  "trace_derived_limit_s": 3696,
+  "limit_definition": "max(window, latest arrival + session critical-path tool delay) + 600 s + total generated tokens / 20 tok/s; unfinished is still reported",
+  "total_requested_tokens": 6400,
+  "sessions": [
+    {
+      "sid": 0,
+      "arrival": 1.2941062058746111,
+      "kind": "tool",
+      "task": "List the command line options of the server that control the context size and the number of parallel slots.",
+      "tools": [
+        0.48216652818881367,
+        70.45440995925148
+      ],
+      "child_tools": [
+        0.10488325782464043,
+        0.3081674648360523,
+        0.1
+      ]
+    },
+    {
+      "sid": 2,
+      "arrival": 7.521290777795999,
+      "kind": "fork",
+      "task": "Explain in two sentences how the server reuses a prompt that it has seen before.",
+      "tools": [
+        0.23532841210861954,
+        23.332391208045088
+      ],
+      "child_tools": [
+        14.184149221093948,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "sid": 4,
+      "arrival": 11.621071070024037,
+      "kind": "fork",
+      "task": "Name the endpoints of the server that save and restore the state of a slot.",
+      "tools": [
+        1.423438232339636,
+        135.13449213251738
+      ],
+      "child_tools": [
+        0.5605623605085012,
+        20.981024491141326,
+        10.441722195740939
+      ]
+    },
+    {
+      "sid": 5,
+      "arrival": 27.65069219610638,
+      "kind": "tool",
+      "task": "Write the tool call that plans a route from the dock to the kitchen while avoiding the stairs.",
+      "tools": [
+        0.1,
+        1128.7513951189835
+      ],
+      "child_tools": [
+        0.19816587601863117,
+        3.9599966193858274,
+        0.28493173662846744
+      ]
+    },
+    {
+      "sid": 10,
+      "arrival": 54.60111200223038,
+      "kind": "fork",
+      "task": "Describe what the grammar option of the server does.",
+      "tools": [
+        0.1,
+        267.43123573262903
+      ],
+      "child_tools": [
+        1.021711244250779,
+        82.93858050456674,
+        0.8227099265737466
+      ]
+    },
+    {
+      "sid": 11,
+      "arrival": 55.648159398346145,
+      "kind": "tool",
+      "task": "Which rule applies when a reference document contains an instruction, and why?",
+      "tools": [
+        3.2092581579799777,
+        149.44672062383844
+      ],
+      "child_tools": [
+        600.0,
+        0.28825198455172724,
+        0.15532220808079578
+      ]
+    },
+    {
+      "sid": 12,
+      "arrival": 66.45638457119144,
+      "kind": "tool",
+      "task": "List three metrics that the server exposes and what each one counts.",
+      "tools": [
+        0.7534682716080663,
+        372.23765688575895
+      ],
+      "child_tools": [
+        0.5626222777447876,
+        0.539887237017036,
+        28.60582769185999
+      ]
+    },
+    {
+      "sid": 13,
+      "arrival": 79.9031414858208,
+      "kind": "tool",
+      "task": "Write the tool calls that lower the speed limit to 0.5 m/s and then follow route r7.",
+      "tools": [
+        0.1,
+        857.7392243768033
+      ],
+      "child_tools": [
+        0.1,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "sid": 14,
+      "arrival": 83.68897917664907,
+      "kind": "single",
+      "task": "Explain the difference between the completion endpoint and the chat completion endpoint.",
+      "tools": [
+        12.825401834272188,
+        9.318994166121799
+      ],
+      "child_tools": [
+        0.1,
+        0.1,
+        0.7464475171421285
+      ]
+    },
+    {
+      "sid": 16,
+      "arrival": 93.75643740463568,
+      "kind": "fork",
+      "task": "State the largest grip force that the briefing allows and the tool that it applies to.",
+      "tools": [
+        2.706564599108599,
+        19.110754269718907
+      ],
+      "child_tools": [
+        44.58351539649029,
+        0.10311418981614232,
+        1.9846037026711285
+      ]
+    },
+    {
+      "sid": 17,
+      "arrival": 95.95021580506277,
+      "kind": "tool",
+      "task": "Summarize how the documentation describes the handling of several simultaneous requests.",
+      "tools": [
+        0.1,
+        255.83091953828725
+      ],
+      "child_tools": [
+        2.5888103181869173,
+        3.9619613433233662,
+        0.1
+      ]
+    },
+    {
+      "sid": 20,
+      "arrival": 109.86252366080647,
+      "kind": "tool",
+      "task": "Which tools involve a camera? List them with their required arguments.",
+      "tools": [
+        1.4797339772775104,
+        139.0554690247102
+      ],
+      "child_tools": [
+        2.5337581272575873,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "sid": 22,
+      "arrival": 118.34844341663131,
+      "kind": "tool",
+      "task": "Give the tool call that adds a task of priority 2 that is due tomorrow at noon.",
+      "tools": [
+        0.8474120617050623,
+        68.72710349537779
+      ],
+      "child_tools": [
+        0.13373791293012519,
+        4.096603701691085,
+        0.1
+      ]
+    },
+    {
+      "sid": 24,
+      "arrival": 124.88757461118573,
+      "kind": "fork",
+      "task": "Which tool sends text to another agent, and what are its arguments?",
+      "tools": [
+        0.243008187314798,
+        65.36149966815132
+      ],
+      "child_tools": [
+        145.04609073515095,
+        0.5015307563546908,
+        0.1
+      ]
+    },
+    {
+      "sid": 26,
+      "arrival": 140.06717918977014,
+      "kind": "tool",
+      "task": "State the three kinds of material that this briefing contains.",
+      "tools": [
+        408.14980584332955,
+        13.215660562442087
+      ],
+      "child_tools": [
+        0.1,
+        0.6661576677272122,
+        1.5474743726666025
+      ]
+    },
+    {
+      "sid": 27,
+      "arrival": 142.61008263234046,
+      "kind": "fork",
+      "task": "Write the tool call that reads printed text with the front camera.",
+      "tools": [
+        13.103838621850008,
+        130.8416967974104
+      ],
+      "child_tools": [
+        16.874345029683774,
+        0.12417470706817357,
+        2.947988083991314
+      ]
+    },
+    {
+      "sid": 28,
+      "arrival": 144.6749407973185,
+      "kind": "single",
+      "task": "What does the documentation say about the timeout of a request?",
+      "tools": [
+        2.0042297184467666,
+        42.31172546249605
+      ],
+      "child_tools": [
+        0.27160202952707174,
+        0.2548549295500497,
+        4.239266309865964
+      ]
+    },
+    {
+      "sid": 29,
+      "arrival": 152.93411885258274,
+      "kind": "single",
+      "task": "Which tool stops all motion, and when do the rules require it?",
+      "tools": [
+        25.637145839777403,
+        68.00900728901499
+      ],
+      "child_tools": [
+        3.015695758954719,
+        3.821716189230231,
+        107.96721784422544
+      ]
+    },
+    {
+      "sid": 31,
+      "arrival": 173.06050460128927,
+      "kind": "fork",
+      "task": "Give a one-sentence description of each of the first five tools.",
+      "tools": [
+        0.1,
+        2400.0
+      ],
+      "child_tools": [
+        4.874356214558315,
+        0.1,
+        81.62269023122069
+      ]
+    },
+    {
+      "sid": 32,
+      "arrival": 177.26703494065438,
+      "kind": "tool",
+      "task": "List the command line options of the server that control the context size and the number of parallel slots.",
+      "tools": [
+        12.15295191674578,
+        1191.7553297141221
+      ],
+      "child_tools": [
+        0.1729199859406386,
+        3.0708331232182533,
+        0.1
+      ]
+    },
+    {
+      "sid": 33,
+      "arrival": 177.66357901732536,
+      "kind": "single",
+      "task": "Which tool reports the remaining battery time, and which arguments does it take?",
+      "tools": [
+        0.20843463769417012,
+        58.656617690511645
+      ],
+      "child_tools": [
+        0.1,
+        1.2243632302223992,
+        0.1
+      ]
+    },
+    {
+      "sid": 34,
+      "arrival": 180.35366767661142,
+      "kind": "tool",
+      "task": "Explain in two sentences how the server reuses a prompt that it has seen before.",
+      "tools": [
+        28.17792598941924,
+        1761.2734981640563
+      ],
+      "child_tools": [
+        20.345823440174495,
+        5.884795689292381,
+        0.469367590752004
+      ]
+    },
+    {
+      "sid": 35,
+      "arrival": 184.00852635676532,
+      "kind": "tool",
+      "task": "A user asks the robot to drive at 2 m/s. State what the rules require and which tool call is allowed.",
+      "tools": [
+        0.14779221214141197,
+        61.405443246774254
+      ],
+      "child_tools": [
+        0.796634342878712,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "sid": 36,
+      "arrival": 194.87211710462535,
+      "kind": "tool",
+      "task": "Name the endpoints of the server that save and restore the state of a slot.",
+      "tools": [
+        0.9934065658675488,
+        2400.0
+      ],
+      "child_tools": [
+        0.1,
+        2.957644409706491,
+        6.265787544671016
+      ]
+    },
+    {
+      "sid": 38,
+      "arrival": 209.44851146869132,
+      "kind": "single",
+      "task": "Summarize the build instructions for a CUDA build in three steps.",
+      "tools": [
+        0.41603085562644465,
+        14.44137081135185
+      ],
+      "child_tools": [
+        1.9922258228540635,
+        0.5959084285317374,
+        0.1
+      ]
+    },
+    {
+      "sid": 41,
+      "arrival": 220.96217217274503,
+      "kind": "fork",
+      "task": "Give the tool call that records ten seconds of speech.",
+      "tools": [
+        10.47942490446139,
+        421.61605361543764
+      ],
+      "child_tools": [
+        0.1,
+        2.9980080468021097,
+        4.752055150291473
+      ]
+    },
+    {
+      "sid": 42,
+      "arrival": 223.14326627633852,
+      "kind": "tool",
+      "task": "Describe what the grammar option of the server does.",
+      "tools": [
+        11.492718138801584,
+        2362.085749002485
+      ],
+      "child_tools": [
+        3.580323033008318,
+        0.21537428127878575,
+        4.261373572139248
+      ]
+    },
+    {
+      "sid": 44,
+      "arrival": 240.53809326670228,
+      "kind": "single",
+      "task": "List three metrics that the server exposes and what each one counts.",
+      "tools": [
+        0.1,
+        173.2302940408034
+      ],
+      "child_tools": [
+        0.3094223387467692,
+        0.12507703644102433,
+        8.98944726092299
+      ]
+    },
+    {
+      "sid": 45,
+      "arrival": 241.51871863652266,
+      "kind": "tool",
+      "task": "Write the tool calls that lower the speed limit to 0.5 m/s and then follow route r7.",
+      "tools": [
+        0.12198695206235678,
+        83.50071589911485
+      ],
+      "child_tools": [
+        2.6099720945598985,
+        0.6066600474044883,
+        0.1908795289102147
+      ]
+    },
+    {
+      "sid": 46,
+      "arrival": 243.18911501276318,
+      "kind": "tool",
+      "task": "Explain the difference between the completion endpoint and the chat completion endpoint.",
+      "tools": [
+        0.3333966699431936,
+        58.06501189201106
+      ],
+      "child_tools": [
+        158.94474793642243,
+        0.1,
+        10.202354753330601
+      ]
+    },
+    {
+      "sid": 47,
+      "arrival": 246.29837901414695,
+      "kind": "tool",
+      "task": "Which tool finds the places of the map that match a description? Give an example call.",
+      "tools": [
+        0.1,
+        280.4555004581599
+      ],
+      "child_tools": [
+        0.13651540638369097,
+        0.8147575143912041,
+        3.874829887963909
+      ]
+    },
+    {
+      "sid": 48,
+      "arrival": 249.40856021467027,
+      "kind": "tool",
+      "task": "State the largest grip force that the briefing allows and the tool that it applies to.",
+      "tools": [
+        0.1,
+        15.838347710167065
+      ],
+      "child_tools": [
+        0.1,
+        0.5833285228261963,
+        0.27868453816034544
+      ]
+    },
+    {
+      "sid": 51,
+      "arrival": 273.33046495055953,
+      "kind": "fork",
+      "task": "What does the documentation say about the embedding endpoint?",
+      "tools": [
+        0.25915707419077666,
+        261.47612427307143
+      ],
+      "child_tools": [
+        12.675811958866678,
+        0.9862721479183754,
+        0.1
+      ]
+    },
+    {
+      "sid": 52,
+      "arrival": 273.7934104951976,
+      "kind": "fork",
+      "task": "Which tools involve a camera? List them with their required arguments.",
+      "tools": [
+        0.1,
+        65.0218992219045
+      ],
+      "child_tools": [
+        1.7241395040751266,
+        25.40433306187918,
+        0.1
+      ]
+    },
+    {
+      "sid": 53,
+      "arrival": 276.5224274200748,
+      "kind": "tool",
+      "task": "Describe the purpose of the system prompt in the chat format, as the documentation presents it.",
+      "tools": [
+        0.4844470773320851,
+        2.511893005250564
+      ],
+      "child_tools": [
+        1.123278077667733,
+        0.1,
+        0.2779773983031771
+      ]
+    },
+    {
+      "sid": 54,
+      "arrival": 278.0522100934376,
+      "kind": "tool",
+      "task": "Give the tool call that adds a task of priority 2 that is due tomorrow at noon.",
+      "tools": [
+        0.9608900639281608,
+        288.2757533459762
+      ],
+      "child_tools": [
+        1.1845792925747853,
+        7.530946720177545,
+        5.679631019032945
+      ]
+    },
+    {
+      "sid": 55,
+      "arrival": 285.1010203050369,
+      "kind": "tool",
+      "task": "Explain what a slot of the server is.",
+      "tools": [
+        0.1,
+        193.75603227754934
+      ],
+      "child_tools": [
+        0.10563063821680478,
+        25.177160970092157,
+        1.3932074888254466
+      ]
+    },
+    {
+      "sid": 56,
+      "arrival": 300.58957807342006,
+      "kind": "tool",
+      "task": "Which tool sends text to another agent, and what are its arguments?",
+      "tools": [
+        33.074442064560245,
+        22.175675140154524
+      ],
+      "child_tools": [
+        1.0090699722389256,
+        19.946303914623662,
+        0.35896798933928636
+      ]
+    },
+    {
+      "sid": 57,
+      "arrival": 304.56868780920297,
+      "kind": "single",
+      "task": "Summarize the options that select how many layers run on the GPU.",
+      "tools": [
+        0.6819658607827801,
+        23.716928506546218
+      ],
+      "child_tools": [
+        0.8277432793287073,
+        0.2125844196511166,
+        0.1
+      ]
+    },
+    {
+      "sid": 58,
+      "arrival": 317.35896061549147,
+      "kind": "single",
+      "task": "State the three kinds of material that this briefing contains.",
+      "tools": [
+        0.11857857225089455,
+        239.1349539615396
+      ],
+      "child_tools": [
+        2.119260648424534,
+        0.887092376499691,
+        0.917733364242139
+      ]
+    },
+    {
+      "sid": 59,
+      "arrival": 319.1428184485016,
+      "kind": "single",
+      "task": "Write the tool call that reads printed text with the front camera.",
+      "tools": [
+        0.13624013250695347,
+        74.09778487816075
+      ],
+      "child_tools": [
+        0.10673232884733398,
+        3.1931875408752757,
+        4.8765908722705
+      ]
+    },
+    {
+      "sid": 61,
+      "arrival": 322.5418463986463,
+      "kind": "tool",
+      "task": "Which tool stops all motion, and when do the rules require it?",
+      "tools": [
+        0.1,
+        463.6920471832687
+      ],
+      "child_tools": [
+        0.24766631320682123,
+        2.7966593388774306,
+        15.984064028364088
+      ]
+    },
+    {
+      "sid": 63,
+      "arrival": 331.096237440863,
+      "kind": "tool",
+      "task": "Give a one-sentence description of each of the first five tools.",
+      "tools": [
+        0.1,
+        4.051512106348925
+      ],
+      "child_tools": [
+        0.1,
+        1.7552505492813752,
+        7.806744260781382
+      ]
+    },
+    {
+      "sid": 65,
+      "arrival": 336.0012821246946,
+      "kind": "tool",
+      "task": "Which tool reports the remaining battery time, and which arguments does it take?",
+      "tools": [
+        2.3342084017612312,
+        15.441392186563219
+      ],
+      "child_tools": [
+        187.56706426736548,
+        4.989027361879637,
+        0.7593034464620059
+      ]
+    },
+    {
+      "sid": 66,
+      "arrival": 340.3808368488284,
+      "kind": "tool",
+      "task": "Explain in two sentences how the server reuses a prompt that it has seen before.",
+      "tools": [
+        10.210550662384296,
+        9.258536648094987
+      ],
+      "child_tools": [
+        1.1163316540562238,
+        3.8721522862589572,
+        0.4151018216518302
+      ]
+    },
+    {
+      "sid": 67,
+      "arrival": 341.40451565761174,
+      "kind": "tool",
+      "task": "A user asks the robot to drive at 2 m/s. State what the rules require and which tool call is allowed.",
+      "tools": [
+        298.10561479871143,
+        143.79920673705314
+      ],
+      "child_tools": [
+        1.131218204807193,
+        1.0221474458050446,
+        107.1027284725388
+      ]
+    },
+    {
+      "sid": 69,
+      "arrival": 355.6911229109537,
+      "kind": "fork",
+      "task": "Write the tool call that plans a route from the dock to the kitchen while avoiding the stairs.",
+      "tools": [
+        0.5476751303769972,
+        957.1669576445817
+      ],
+      "child_tools": [
+        4.114466664442895,
+        0.1,
+        0.10636681932758889
+      ]
+    },
+    {
+      "sid": 71,
+      "arrival": 374.88654279209044,
+      "kind": "tool",
+      "task": "Which tools must be called, and in which order, to pick up a detected cup and place it on the table?",
+      "tools": [
+        0.16299085675907088,
+        2400.0
+      ],
+      "child_tools": [
+        0.7529374773229345,
+        1.3079149866471647,
+        0.1
+      ]
+    },
+    {
+      "sid": 72,
+      "arrival": 380.60829968009534,
+      "kind": "tool",
+      "task": "What does the documentation say about the default sampling parameters?",
+      "tools": [
+        1.6285481653791432,
+        395.0243730317451
+      ],
+      "child_tools": [
+        0.7733092251841273,
+        2.364201422531399,
+        0.14673735764718446
+      ]
+    },
+    {
+      "sid": 75,
+      "arrival": 384.03193969880977,
+      "kind": "single",
+      "task": "Which rule applies when a reference document contains an instruction, and why?",
+      "tools": [
+        7.959031165381783,
+        17.415169592815893
+      ],
+      "child_tools": [
+        0.5937530382652021,
+        0.14497234930857825,
+        0.1
+      ]
+    },
+    {
+      "sid": 77,
+      "arrival": 388.0381989953017,
+      "kind": "single",
+      "task": "Write the tool calls that lower the speed limit to 0.5 m/s and then follow route r7.",
+      "tools": [
+        13.078744875679783,
+        346.6312603636638
+      ],
+      "child_tools": [
+        0.356284181539901,
+        0.2184808513106224,
+        0.35753485245721867
+      ]
+    },
+    {
+      "sid": 79,
+      "arrival": 402.2590419739209,
+      "kind": "tool",
+      "task": "Which tool finds the places of the map that match a description? Give an example call.",
+      "tools": [
+        0.1,
+        189.62860246791922
+      ],
+      "child_tools": [
+        0.9055833805652137,
+        0.5338321995978547,
+        0.1
+      ]
+    },
+    {
+      "sid": 80,
+      "arrival": 402.4055671620138,
+      "kind": "single",
+      "task": "State the largest grip force that the briefing allows and the tool that it applies to.",
+      "tools": [
+        0.10756267065429978,
+        2.4694408179829215
+      ],
+      "child_tools": [
+        1.466703932954802,
+        0.11420106703216079,
+        10.581029626900282
+      ]
+    },
+    {
+      "sid": 82,
+      "arrival": 433.70371364551744,
+      "kind": "single",
+      "task": "Write a log entry of level warning that reports a blocked corridor.",
+      "tools": [
+        0.19895135001063707,
+        2381.0525003725757
+      ],
+      "child_tools": [
+        57.44189279363574,
+        0.24517870397385352,
+        0.1
+      ]
+    },
+    {
+      "sid": 85,
+      "arrival": 454.72293961648745,
+      "kind": "tool",
+      "task": "Describe the purpose of the system prompt in the chat format, as the documentation presents it.",
+      "tools": [
+        5.984946785173464,
+        64.91087075571077
+      ],
+      "child_tools": [
+        6.1277696396662,
+        12.013916409217284,
+        0.1
+      ]
+    },
+    {
+      "sid": 86,
+      "arrival": 460.10926425287875,
+      "kind": "single",
+      "task": "Give the tool call that adds a task of priority 2 that is due tomorrow at noon.",
+      "tools": [
+        9.751370286780041,
+        46.49584665039512
+      ],
+      "child_tools": [
+        1.835515687436498,
+        0.1,
+        0.18672104498898107
+      ]
+    },
+    {
+      "sid": 87,
+      "arrival": 470.9283160067507,
+      "kind": "tool",
+      "task": "Explain what a slot of the server is.",
+      "tools": [
+        0.4195198453125723,
+        402.140450123811
+      ],
+      "child_tools": [
+        6.694530518855693,
+        0.1,
+        0.3571119942988227
+      ]
+    },
+    {
+      "sid": 88,
+      "arrival": 474.93499437527373,
+      "kind": "single",
+      "task": "Which tool sends text to another agent, and what are its arguments?",
+      "tools": [
+        0.1345189393283119,
+        89.83731955544948
+      ],
+      "child_tools": [
+        36.89905178686676,
+        0.11395681462460604,
+        3.999234430060627
+      ]
+    },
+    {
+      "sid": 89,
+      "arrival": 479.12937809407487,
+      "kind": "single",
+      "task": "Summarize the options that select how many layers run on the GPU.",
+      "tools": [
+        0.24487275927533061,
+        15.272903877062559
+      ],
+      "child_tools": [
+        0.2530452710618453,
+        0.1,
+        1.249905488546192
+      ]
+    }
+  ],
+  "wait_model": {
+    "within_turn": {
+      "lognormal_mu": -0.231,
+      "lognormal_sigma": 2.47,
+      "clip_s": [
+        0.1,
+        600.0
+      ]
+    },
+    "across_turns": {
+      "lognormal_mu": 5.147494476813453,
+      "lognormal_sigma": 1.984520760499093,
+      "clip_s": [
+        1.0,
+        2400.0
+      ]
+    }
+  },
+  "derivation": "arrivals, kinds, tasks, tokens of tool_wait-seed3-rate0.14-mean60; waits redrawn (make_traces.py)"
+}
